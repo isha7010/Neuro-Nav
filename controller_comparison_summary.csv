@@ -1,0 +1,3 @@
+controller,successes,scenarios,mean_steps,total_blocked,mean_spikes,total_safety_overrides,success_rate_pct
+baseline,14,14,337.7142857142857,154,1.5667884759196735,0,100.0
+trained,13,14,254.92857142857142,39,1.071917864291182,165,92.85714285714286
